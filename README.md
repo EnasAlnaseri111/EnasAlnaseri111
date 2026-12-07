@@ -146,7 +146,7 @@ Grafana and Looker Studio.
 </tr>
 </table>
 
-<sub>Also earned: <b>Foundations of Leadership</b> digital certificate (CLR), NSLS, Apr 2026.</sub>
+<sub>Also earned: <a href="https://app.nsls.org/web/public/social/share/clr/RrsmDHpFQ9AMdeetUPoH7x"><b>Foundations of Leadership</b> digital certificate (CLR)</a>, NSLS, Apr 2026 · <a href="https://app.nsls.org/web/public/social/share/clr/RrsmDHpFQ9AMdeetUPoH7x">✔ Verify credential</a></sub>
 
 ---
 
