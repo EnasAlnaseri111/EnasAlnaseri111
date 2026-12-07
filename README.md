@@ -16,7 +16,7 @@ whether an AI agent really did what it claims.
 
 - 🔐 **Focus:** incident response, digital forensics, security analytics and AI security
 - 🛰️ **Research:** INSuRE+E (Fall 2026, UAlbany Team 2), AI agents that recover hidden images and text from raw radio recordings
-- 🏅 **Leadership:** NSLS Certified Leader, award-winning professional
+- 🏆 **Leadership:** NSLS Certified Leader, award-winning professional
 - 🤝 **Open to** roles and collaborations in cybersecurity, digital forensics and AI security
 
 ## 🔬 Featured research
@@ -120,6 +120,33 @@ Grafana and Looker Studio.
 
 **University at Albany, SUNY**: MS in Informatics<br>
 <sub>Coursework and projects in cybersecurity, digital forensics, incident response and data analytics</sub>
+
+## 🏅 Certifications
+
+<table>
+<tr>
+<td align="center" width="50%" valign="top">
+  <a href="https://app.nsls.org/web/public/social/share/badge/LLrjyjyNzTt9AmkLGW1Hhs">
+    <img src="https://app.nsls.org/api/public/shared/files/get/24529" alt="NSLS Foundations of Leadership Certificate badge (FOL 101-2)" width="120">
+  </a>
+  <br><b>Foundations of Leadership Certificate</b>
+  <br><sub>The National Society of Leadership and Success (NSLS) · Apr 2026</sub>
+  <br><sub>Goal setting, emotional intelligence, resilience and confidence</sub>
+  <br><a href="https://app.nsls.org/web/public/social/share/badge/LLrjyjyNzTt9AmkLGW1Hhs"><sub>✔ Verify credential</sub></a>
+</td>
+<td align="center" width="50%" valign="top">
+  <a href="https://app.nsls.org/web/public/social/share/badge/TBxnpCDwCnrpSNL6hH6QSc">
+    <img src="https://app.nsls.org/api/public/shared/files/get/24528" alt="NSLS Orientation and Leadership Training Certificate badge (FOL 101-1)" width="120">
+  </a>
+  <br><b>Orientation and Leadership Training Certificate</b>
+  <br><sub>The National Society of Leadership and Success (NSLS) · Feb 2026</sub>
+  <br><sub>Communication, collaboration and creative problem-solving</sub>
+  <br><a href="https://app.nsls.org/web/public/social/share/badge/TBxnpCDwCnrpSNL6hH6QSc"><sub>✔ Verify credential</sub></a>
+</td>
+</tr>
+</table>
+
+<sub>Also earned: <b>Foundations of Leadership</b> digital certificate (CLR), NSLS, Apr 2026.</sub>
 
 ---
 
