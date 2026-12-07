@@ -5,12 +5,12 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Cybersecurity_%26_Digital_Forensics-0F172A?style=for-the-badge" alt="Focus: Cybersecurity and Digital Forensics">
   <img src="https://img.shields.io/badge/Research-AI_Agents_%C2%B7_RF_Signals-0891B2?style=for-the-badge" alt="Research: AI agents and RF signals">
-  <img src="https://img.shields.io/badge/University_at_Albany-MS_Informatics-F59E0B?style=for-the-badge" alt="University at Albany, MS Informatics">
+  <img src="https://img.shields.io/badge/University_at_Albany-MS_Cybersecurity_%26_Digital_Forensics-F59E0B?style=for-the-badge" alt="University at Albany, MS Cybersecurity and Digital Forensics">
 </p>
 
 ## 👋 About me
 
-I am a cybersecurity and digital forensics professional with an **MS in Informatics from the University at Albany**.
+I am a cybersecurity and digital forensics professional with an **MS in Cybersecurity & Digital Forensics** and a **BS in Informatics** from the University at Albany.
 I like work where the evidence decides: taking an incident apart, measuring a system under stress, or testing
 whether an AI agent really did what it claims.
 
@@ -118,7 +118,7 @@ Grafana and Looker Studio.
 
 ## 🎓 Education
 
-**University at Albany, SUNY**: MS in Informatics<br>
+**University at Albany, SUNY**: MS in Cybersecurity & Digital Forensics · BS in Informatics<br>
 <sub>Coursework and projects in cybersecurity, digital forensics, incident response and data analytics</sub>
 
 ## 🏅 Certifications
