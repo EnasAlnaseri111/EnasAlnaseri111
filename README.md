@@ -125,7 +125,7 @@ Grafana and Looker Studio.
 
 <table>
 <tr>
-<td align="center" width="50%" valign="top">
+<td align="center" width="33%" valign="top">
   <a href="https://app.nsls.org/web/public/social/share/badge/LLrjyjyNzTt9AmkLGW1Hhs">
     <img src="https://app.nsls.org/api/public/shared/files/get/24529" alt="NSLS Foundations of Leadership Certificate badge (FOL 101-2)" width="120">
   </a>
@@ -134,7 +134,7 @@ Grafana and Looker Studio.
   <br><sub>Goal setting, emotional intelligence, resilience and confidence</sub>
   <br><a href="https://app.nsls.org/web/public/social/share/badge/LLrjyjyNzTt9AmkLGW1Hhs"><sub>✔ Verify credential</sub></a>
 </td>
-<td align="center" width="50%" valign="top">
+<td align="center" width="33%" valign="top">
   <a href="https://app.nsls.org/web/public/social/share/badge/TBxnpCDwCnrpSNL6hH6QSc">
     <img src="https://app.nsls.org/api/public/shared/files/get/24528" alt="NSLS Orientation and Leadership Training Certificate badge (FOL 101-1)" width="120">
   </a>
@@ -143,10 +143,17 @@ Grafana and Looker Studio.
   <br><sub>Communication, collaboration and creative problem-solving</sub>
   <br><a href="https://app.nsls.org/web/public/social/share/badge/TBxnpCDwCnrpSNL6hH6QSc"><sub>✔ Verify credential</sub></a>
 </td>
+<td align="center" width="33%" valign="top">
+  <a href="https://app.nsls.org/web/public/social/share/clr/RrsmDHpFQ9AMdeetUPoH7x">
+    <img src="https://app.nsls.org/assets/logo-round-Dgqr_wI_.png" alt="NSLS Foundations of Leadership Digital Certificate" width="120">
+  </a>
+  <br><b>Foundations of Leadership Digital Certificate</b>
+  <br><sub>The National Society of Leadership and Success (NSLS) · Apr 2026</sub>
+  <br><sub>Verified learner record for the full Foundations of Leadership program</sub>
+  <br><a href="https://app.nsls.org/web/public/social/share/clr/RrsmDHpFQ9AMdeetUPoH7x"><sub>✔ Verify credential</sub></a>
+</td>
 </tr>
 </table>
-
-<sub>Also earned: <a href="https://app.nsls.org/web/public/social/share/clr/RrsmDHpFQ9AMdeetUPoH7x"><b>Foundations of Leadership</b> digital certificate (CLR)</a>, NSLS, Apr 2026 · <a href="https://app.nsls.org/web/public/social/share/clr/RrsmDHpFQ9AMdeetUPoH7x">✔ Verify credential</a></sub>
 
 ---
 
